@@ -6,7 +6,7 @@ INFO     [__main__] Total registered components: 27
 * Running on local URL:  http://127.0.0.1:7788
 
 To create a public link, set `share=True` in `launch()`.
-/Users/kanonhara/.venv/lib/python3.11/site-packages/browser_use/agent/message_manager/views.py:59: LangChainBetaWarning: The function `load` is in beta. It is actively being worked on, so the API may change.
+/Users/username/.venv/lib/python3.11/site-packages/browser_use/agent/message_manager/views.py:59: LangChainBetaWarning: The function `load` is in beta. It is actively being worked on, so the API may change.
   value['message'] = load(value['message'])
 INFO     [agent] 🚀 Starting task: go to google.com and type 'OpenAI' click search and give me the first url
 INFO     [src.agent.custom_agent] 
